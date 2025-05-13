@@ -51,7 +51,7 @@ export default function Header(props: Props) {
                   height={32}
                   className="w-8 h-8"
                 />
-                <div className="flex flex-col">
+                <div className="hidden md:flex flex-col">
                   <span className="text-white font-bold text-sm leading-tight">meaningful</span>
                   <span className="text-white font-bold text-sm leading-tight">innovations</span>
                 </div>
