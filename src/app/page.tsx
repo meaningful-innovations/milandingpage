@@ -28,14 +28,17 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-6 md:gap-10 p-4 md:p-10 w-full md:w-[50%] text-gray-500">
-          <h1 className="text-lg md:text-xl border-b border-gray-800 md:text-start text-center">Our Products</h1>
+        <div className="flex flex-col gap-6 md:gap-10 p-4 md:p-10 w-full md:w-[80%] text-gray-500">
+          <h1 className="text-lg md:text-xl border-b border-gray-800 md:text-start text-center italic">Founded By</h1>
           <div className="flex flex-col md:flex-row gap-4 md:gap-0 md:justify-between w-full">
-            <Link href="/db" className="hover:text-white transition-all duration-300 text-center md:text-left">
-              <h1 className="text-base md:text-lg">DocBot</h1>
+            <Link href="https://www.linkedin.com/in/glen-brauer/" target="_blank" className="hover:text-white transition-all duration-300 text-center md:text-left hover:underline">
+              <h1 className="text-base md:text-lg">Glen Brauer</h1>
             </Link>
-            <Link href="/sfudocbot" className="hover:text-white transition-all duration-300 text-center md:text-left">
-              <h1 className="text-base md:text-lg">DocBot SFU Demo</h1>
+            <Link href="https://www.linkedin.com/in/josh-randall-ca/" target="_blank" className="hover:text-white transition-all duration-300 text-center md:text-left hover:underline">
+              <h1 className="text-base md:text-lg">Josh Randall</h1>
+            </Link>
+            <Link href="https://www.linkedin.com/in/amit-bhattacharya-551aa6202/" target="_blank" className="hover:text-white transition-all duration-300 text-center md:text-left hover:underline">
+              <h1 className="text-base md:text-lg">Amit Bhattacharya</h1>
             </Link>
             {/* <Link href="/db">
               <h1>SARA</h1>
