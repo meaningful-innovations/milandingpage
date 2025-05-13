@@ -11,7 +11,7 @@ const founders = [
   {
     name: "Glen Brauer",
     role: "Co-Founder & CEO",
-    bio: "Innovator & Filmmaker",
+    bio: "Higher-ed AI innovator and Business Analyst at SFU",
     image: "/glen.jpg",
     linkedin: "https://www.linkedin.com/in/glen-brauer"
   },

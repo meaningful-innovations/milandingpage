@@ -39,7 +39,7 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold mb-1">Email</h4>
-                  <p className="text-gray-400">contact@meaningfulinnovations.com</p>
+                  <p className="text-gray-400 break-all">contact@meaningfulinnovations.com</p>
                 </div>
               </div>
 
@@ -64,7 +64,7 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold mb-1">Location</h4>
-                  <p className="text-gray-400">San Francisco, CA</p>
+                  <p className="text-gray-400">Vancouver, BC</p>
                 </div>
               </div>
 
