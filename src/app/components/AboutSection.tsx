@@ -10,7 +10,7 @@ const founders = [
   {
     name: "Glen Brauer",
     role: "Co-Founder & CEO",
-    bio: "Innovator & Filmmaker",
+    bio: "Innovator and Business Analyst",
     image: "/glen.jpg"
   },
   {
@@ -22,7 +22,7 @@ const founders = [
   {
     name: "Amit Bhattacharya",
     role: "Co-Founder & CTO",
-    bio: "Full-stack web developer specializing in front-end design",
+    bio: "Software Developer and AI Enthusiast",
     image: "/amit.jpg"
   }
 ];

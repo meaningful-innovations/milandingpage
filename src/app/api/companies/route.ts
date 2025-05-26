@@ -4,30 +4,29 @@ import { prisma } from '@/lib/prisma';
 export async function GET() {
   try {
     console.log('Attempting to connect to database...');
-    
-    // Test the connection
     await prisma.$connect();
     console.log('Database connection successful');
-    
-    const companies = await prisma.company.findMany({
-      include: {
-        depts: {
-          select: {
-            id: true,
-            name: true,
-          },
-        },
-      },
+
+    // Fetch companies and departments separately
+    const companies = await prisma.company.findMany();
+    const allDepts = await prisma.dept.findMany({
+      select: { id: true, name: true, companyId: true }
     });
-    console.log("test connection")
-    console.log('Companies fetched successfully:', companies);
-    return NextResponse.json(companies);
+
+    // Attach depts to their companies
+    const companiesWithDepts = companies.map(company => ({
+      ...company,
+      depts: allDepts.filter(dept => dept.companyId === company.id)
+    }));
+
+    console.log('Companies fetched successfully:', companiesWithDepts);
+    return NextResponse.json(companiesWithDepts);
   } catch (error) {
-    console.error('Error in companies API:', error);
-    return NextResponse.json({ 
-      error: 'Failed to fetch companies',
-      details: error instanceof Error ? error.message : 'Unknown error'
-    }, { status: 500 });
+    console.error('Error fetching companies:', error);
+    return NextResponse.json(
+      { error: 'Failed to fetch companies' },
+      { status: 500 }
+    );
   } finally {
     await prisma.$disconnect();
   }

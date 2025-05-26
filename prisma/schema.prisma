@@ -18,11 +18,12 @@ model Company {
 }
 
 model Dept {
-    id        String     @id @default(auto()) @map("_id") @db.ObjectId
-    name      String
-    company   Company    @relation(fields: [companyId], references: [id])
-    companyId String     @db.ObjectId
-    docs      Document[]
+    id            String     @id @default(auto()) @map("_id") @db.ObjectId
+    name          String
+    company       Company    @relation(fields: [companyId], references: [id])
+    companyId     String     @db.ObjectId
+    docs          Document[]
+    chatbotConfig Json? // Optional JSON field for chatbot configuration
 }
 
 model Document {

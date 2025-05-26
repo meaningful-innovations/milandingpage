@@ -18,14 +18,14 @@ const founders = [
   {
     name: "Josh Randall",
     role: "Co-Founder & COO",
-    bio: "Data analytics professional and data leader",
+    bio: "Data Analytics Professional and Data Leader",
     image: "/josh.jpg",
     linkedin: "https://www.linkedin.com/in/josh-randall-ca"
   },
   {
     name: "Amit Bhattacharya",
     role: "Co-Founder & CTO",
-    bio: "Full-stack web developer specializing in front-end design",
+    bio: "Software Developer and AI Enthusiast",
     image: "/amit.jpg",
     linkedin: "https://www.linkedin.com/in/amit-bhattacharya-551aa6202"
   }

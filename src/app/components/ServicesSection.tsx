@@ -28,7 +28,7 @@ export default function ServicesSection() {
     <div id="services-section" className={`w-full md:w-[80%] py-16 px-4 md:px-10 border-t border-gray-800 ${montserrat.className}`}>
       <div className="text-center mb-16">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">
-          Introducing <span className="underline decoration-blue-100 decoration-2 underline-offset-8">docBot</span>
+          Introducing <span className="underline decoration-blue-100 decoration-2 underline-offset-8">Docbot</span>
         </h2>
         <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
           A powerful RAG-powered chatbot that transforms how you interact with your documents and knowledge base

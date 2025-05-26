@@ -114,6 +114,38 @@ const HeroSection = () => {
             Pioneering AI solutions and research
           </motion.p>
         </motion.div>
+
+        {/* Scroll indicator */}
+        <motion.div
+          className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+          initial={{ opacity: 0, y: -10 }}
+          animate={{ 
+            opacity: 1, 
+            y: 0,
+          }}
+          transition={{ 
+            duration: 1,
+            delay: 1,
+          }}
+        >
+          <motion.div
+            className="w-6 h-10 border-2 border-white/30 rounded-full p-1"
+            initial={{ opacity: 0.5 }}
+            animate={{ opacity: 1 }}
+          >
+            <motion.div 
+              className="w-1.5 h-3 bg-white rounded-full mx-auto"
+              animate={{ 
+                y: [0, 12, 0],
+              }}
+              transition={{ 
+                duration: 1.5,
+                repeat: Infinity,
+                ease: "easeInOut"
+              }}
+            />
+          </motion.div>
+        </motion.div>
       </div>
 
       {/* Animated gradient orbs */}

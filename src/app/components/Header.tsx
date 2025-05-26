@@ -61,7 +61,7 @@ export default function Header(props: Props) {
             {/* Desktop Navigation */}
             <nav className="hidden md:flex space-x-8">
               <a href="#services-section" className="text-gray-300 hover:text-white transition-colors duration-200">
-                docBot
+                Docbot
               </a>
               <a href="#about" className="text-gray-300 hover:text-white transition-colors duration-200">
                 About
