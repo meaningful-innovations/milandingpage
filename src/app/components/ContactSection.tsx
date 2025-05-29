@@ -13,11 +13,11 @@ export default function ContactSection() {
   const [state, formAction] = useActionState(handleSubmit, null);
 
   return (
-    <section id="contact" className="py-20 border-t border-gray-800">
+    <section id="contact" className="py-20 border-t text-white  border-gray-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className={`${montserrat.className} text-4xl font-bold mb-4`}>
-            Get in Touch
+            Get in <span className="underline decoration-blue-100 decoration-2 underline-offset-8">Touch</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
             Have questions about docBot? We're here to help. Send us a message and we'll get back to you as soon as possible.
