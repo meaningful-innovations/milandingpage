@@ -37,21 +37,21 @@ export default function DocBotAbout() {
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800">
             <h3 className="text-xl font-bold mb-4 text-white">Advanced RAG Technology</h3>
             <p className="text-gray-400">
-              Our state-of-the-art Retrieval Augmented Generation system ensures accurate and contextually relevant responses, making docBot one of the most intelligent document assistants available.
+              Our state-of-the-art Retrieval Augmented Generation system ensures accurate and contextually relevant responses, making Docbot one of the most intelligent document assistants available.
             </p>
           </div>
 
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800">
             <h3 className="text-xl font-bold mb-4 text-white">Enterprise Ready</h3>
             <p className="text-gray-400">
-              Designed for scale and reliability, docBot handles millions of queries with consistent performance, making it the perfect solution for organizations of any size.
+              Designed for scale and reliability, Docbot handles millions of queries with consistent performance, making it the perfect solution for organizations of any size.
             </p>
           </div>
 
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800">
             <h3 className="text-xl font-bold mb-4 text-white">Continuous Learning</h3>
             <p className="text-gray-400">
-              docBot continuously improves its understanding and responses through advanced machine learning algorithms, ensuring better results over time.
+              Docbot continuously improves its understanding and responses through advanced machine learning algorithms, ensuring better results over time.
             </p>
           </div>
         </div>
@@ -66,7 +66,7 @@ export default function DocBotAbout() {
             ))}
           </div>
 
-          <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800">
+          {/* <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800">
             <h3 className="text-xl font-bold mb-4 text-white">Trusted by Industry Leaders</h3>
             <p className="text-gray-400 mb-4">
               Join the growing list of organizations that trust docBot for their document processing needs.
@@ -78,7 +78,7 @@ export default function DocBotAbout() {
               <div className="text-gray-400 text-sm">Education</div>
               <div className="text-gray-400 text-sm">Technology</div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </div>

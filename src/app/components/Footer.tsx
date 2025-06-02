@@ -104,7 +104,7 @@ export default function Footer() {
 
       {/* Footer Links */}
       <div className="w-full md:w-[80%] mx-auto py-12 px-4 md:px-10 border-t border-gray-800">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+        {/* <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           <div>
             <h3 className="text-white font-bold mb-4">Product</h3>
             <ul className="space-y-2">
@@ -161,10 +161,10 @@ export default function Footer() {
               </li>
             </ul>
           </div>
-        </div>
+        </div> */}
 
         {/* Copyright */}
-        <div className="mt-12 pt-8 border-t border-gray-800 text-center">
+        <div className="mt-12 pt-8 border-t-0 border-gray-800 text-center">
           <p className="text-gray-400">
             © {new Date().getFullYear()} Meaningful Innovations. All rights reserved.
           </p>

@@ -66,9 +66,9 @@ export default function Header(props: Props) {
               <a href="#about" className="text-gray-300 hover:text-white transition-colors duration-200">
                 About
               </a>
-              <a href="#contact" className="text-gray-300 hover:text-white transition-colors duration-200">
+              {/* <a href="#contact" className="text-gray-300 hover:text-white transition-colors duration-200">
                 Contact
-              </a>
+              </a> */}
             </nav>
           </div>
         </div>

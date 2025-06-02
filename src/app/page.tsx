@@ -14,7 +14,7 @@ export default function Home() {
       <ServicesSection />
       <DocBotAbout />
       <AboutSection />
-      <ContactSection />
+      {/* <ContactSection /> */}
       <Footer />
     </div>
   );
