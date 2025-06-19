@@ -1,6 +1,10 @@
+'use client';
+
 import { Montserrat } from 'next/font/google';
 import Image from 'next/image';
 import { GeistMono } from 'geist/font/mono';
+import { useState } from 'react';
+
 
 const montserrat = Montserrat({
   weight: ['400', '700'],
@@ -26,7 +30,7 @@ const founders = [
     name: "Amit Bhattacharya",
     role: "Co-Founder & CTO",
     bio: "Software Developer and AI Enthusiast",
-    image: "/amit.jpg",
+    image: "/amit_headshot.jpg",
     linkedin: "https://www.linkedin.com/in/amit-bhattacharya-551aa6202"
   }
 ];
@@ -52,6 +56,8 @@ const footerLinks = {
 };
 
 export default function Footer() {
+  const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
+
   return (
     <footer className={`w-full bg-gray-900/50 backdrop-blur-sm border-t border-gray-800 ${montserrat.className}`}>
       {/* Founders Section */}
@@ -163,13 +169,24 @@ export default function Footer() {
           </div>
         </div> */}
 
-        {/* Copyright */}
+        {/* Copyright and Privacy Policy */}
         <div className="mt-12 pt-8 border-t-0 border-gray-800 text-center">
-          <p className="text-gray-400">
-            © {new Date().getFullYear()} Meaningful Innovations. All rights reserved.
-          </p>
+          <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
+            <p className="text-gray-400">
+              © {new Date().getFullYear()} Meaningful Innovations. All rights reserved.
+            </p>
+            <a
+              href="/privacy"
+              className="text-gray-400 hover:text-white transition-colors"
+            >
+              Privacy Policy
+            </a>
+          </div>
         </div>
       </div>
+
+      {/* Privacy Policy Modal */}
+      
     </footer>
   );
 } 
