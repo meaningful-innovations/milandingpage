@@ -103,7 +103,7 @@ export default function Footer() {
       <div className="w-full md:w-[80%] mx-auto py-12 px-4 md:px-10 border-t border-gray-800">
         <div className="text-center max-w-3xl mx-auto">
           <p className={`text-base md:text-lg text-white font-light ${GeistMono.className}`}>
-            "Empowering organizations with intelligent document solutions that transform how people interact with information."
+            "Empowering organizations with intelligent AI solutions that transform how people interact with information."
           </p>
         </div>
       </div>
