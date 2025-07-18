@@ -12,7 +12,7 @@ export default function Home() {
     <div className="min-h-[100vh] w-full flex flex-col items-center justify-center">
       <Header />
       <HeroSection />
-      <VideoSection />
+      {/* <VideoSection /> */}
       <ServicesSection />
       <DocBotAbout />
       <AboutSection />
