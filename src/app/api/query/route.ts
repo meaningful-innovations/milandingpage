@@ -52,10 +52,12 @@ export async function POST(req: NextRequest) {
 
     const contexts = result.matches.map((m) => m.metadata?.text || '');
     
-    // Extract sources and deduplicate them, filtering out empty or undefined sources
-    const sources = [...new Set(result.matches
-      .map((m) => m.metadata?.source)
-      .filter((source): source is string => !!source))];
+    // Extract sources with scores and deduplicate them, filtering out empty or undefined sources
+    const sourcesWithScores = result.matches
+      .filter((m) => m.metadata?.source && m.score !== undefined)
+      .map((m) => `${m.metadata!.source} (Score: ${m.score!.toFixed(3)})`);
+    
+    const sources = [...new Set(sourcesWithScores)];
       
     // Format conversation history
     const formattedHistory = conversationHistory

@@ -32,7 +32,7 @@ const VideoSection = () => {
             <div className="relative w-full sm:w-[50vw] aspect-video rounded-xl overflow-hidden shadow-2xl">
               <iframe
                 className="mx-auto w-full h-full"
-                src="https://www.youtube.com/embed/67sxIv2VX_c?modestbranding=1&rel=0&showinfo=0&controls=1&autoplay=0&mute=0&enablejsapi=1"
+                src="https://www.youtube.com/embed/fSfVqRvVbDg?modestbranding=1&rel=0&showinfo=0&controls=1&autoplay=0&mute=0&enablejsapi=1"
                 title="Meaningful Innovations Introduction"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
