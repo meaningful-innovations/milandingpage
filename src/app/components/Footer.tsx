@@ -62,11 +62,11 @@ export default function Footer() {
     <footer className={`w-full bg-gray-900/50 backdrop-blur-sm border-t border-gray-800 ${montserrat.className}`}>
       {/* Founders Section */}
       <div className="w-full md:w-[80%] mx-auto py-16 px-4 md:px-10 border-t border-gray-800">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">
+        <div className="text-center md:text-start mb-16">
+          <h2 className="text-3xl md:text-[3rem] font-bold mb-4 text-white">
             Meet Our <span className="underline decoration-blue-100 decoration-2 underline-offset-8">Team</span>
           </h2>
-          <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
+          <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto md:mx-0">
             The passionate minds behind Meaningful Innovations
           </p>
         </div>
@@ -81,18 +81,18 @@ export default function Footer() {
               className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-blue-500 transition-colors duration-300"
             >
               <div className="flex flex-col items-center text-center">
-                <div className="w-24 h-24 rounded-full overflow-hidden mb-4">
+                <div className="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden mb-2 md:mb-5">
                   <Image
                     src={founder.image}
                     alt={founder.name}
-                    width={96}
-                    height={96}
+                    width={120}
+                    height={120}
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <h3 className="text-xl font-bold text-white mb-1">{founder.name}</h3>
-                <p className="text-blue-400 text-sm mb-2">{founder.role}</p>
-                <p className="text-gray-400 text-sm">{founder.bio}</p>
+                <h3 className="text-xl md:text-[1.75rem] font-bold text-white mb-1">{founder.name}</h3>
+                <p className="text-blue-400 text-sm md:text-[1.2rem] mb-2">{founder.role}</p>
+                <p className="text-gray-400 text-sm md:text-[1.2rem]">{founder.bio}</p>
               </div>
             </a>
           ))}

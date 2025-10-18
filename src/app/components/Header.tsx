@@ -18,9 +18,9 @@ export default function Header(props: Props) {
 
   useEffect(() => {
     const handleScroll = () => {
-      const servicesSection = document.getElementById('services-section')
-      if (servicesSection) {
-        const rect = servicesSection.getBoundingClientRect()
+      const productsSection = document.getElementById('products-about')
+      if (productsSection) {
+        const rect = productsSection.getBoundingClientRect()
         setIsVisible(rect.top <= 0)
       }
       setIsScrolled(window.scrollY > 50)
@@ -60,8 +60,8 @@ export default function Header(props: Props) {
             
             {/* Desktop Navigation */}
             <nav className="hidden md:flex space-x-8">
-              <a href="#services-section" className="text-gray-300 hover:text-white transition-colors duration-200">
-                Docbot
+              <a href="#products-about" className="text-gray-300 hover:text-white transition-colors duration-200">
+                Products
               </a>
               <a href="#about" className="text-gray-300 hover:text-white transition-colors duration-200">
                 About

@@ -1,21 +1,77 @@
 'use server';
 
+import { Resend } from 'resend';
+
+const resend = new Resend(process.env.RESEND_API_KEY);
+
 export async function handleSubmit(prevState: any, formData: FormData) {
-  const name = formData.get('name');
-  const email = formData.get('email');
-  const message = formData.get('message');
+  const name = formData.get('name') as string;
+  const email = formData.get('email') as string;
+  const phone = formData.get('phone') as string;
+  const company = formData.get('company') as string;
+  const message = formData.get('message') as string;
 
-  // Here you would typically:
-  // 1. Validate the input
-  // 2. Send an email using a service like SendGrid, AWS SES, etc.
-  // 3. Store in a database if needed
-  // 4. Return success/error state
+  // Validate required fields
+  if (!name || !email || !message) {
+    return {
+      message: 'Please fill in all required fields.',
+      success: false
+    };
+  }
 
-  console.log('Form submission:', { name, email, message });
-  
-  // For now, we'll just return a success message
-  return {
-    message: 'Thank you for your message. We will get back to you soon!',
-    success: true
-  };
+  try {
+    // Create email content
+    const emailContent = `
+New contact form submission from SARA website:
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone || 'Not provided'}
+Company: ${company || 'Not provided'}
+
+Message:
+${message}
+
+---
+This message was sent from the SARA contact form.
+    `.trim();
+
+    // Send email using Resend
+    const { data, error } = await resend.emails.send({
+      from: 'SARA Contact Form <noreply@meaningfulinnovations.org>',
+      to: ['info@meaningfulinnovations.org'],
+      subject: `New Contact Form Submission from ${name}`,
+      text: emailContent,
+      replyTo: email,
+    });
+
+    if (error) {
+      console.error('Resend error:', error);
+      throw new Error('Failed to send email');
+    }
+
+    console.log('Email sent successfully via Resend:', data);
+    
+    return {
+      message: 'Thank you for your message! We will get back to you soon.',
+      success: true
+    };
+  } catch (error) {
+    console.error('Error sending email:', error);
+    
+    // Fallback: Log the submission for manual processing
+    console.log('Form submission (email failed):', { 
+      name, 
+      email, 
+      phone, 
+      company, 
+      message,
+      timestamp: new Date().toISOString()
+    });
+    
+    return {
+      message: 'Thank you for your message! We will get back to you soon.',
+      success: true // Still show success to user, but log the issue
+    };
+  }
 } 

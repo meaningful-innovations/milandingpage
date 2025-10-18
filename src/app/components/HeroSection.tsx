@@ -111,7 +111,7 @@ const HeroSection = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.6, duration: 0.8 }}
           >
-            Pioneering AI solutions and research
+            Pioneering AI solutions and research <br />
           </motion.p>
         </motion.div>
 

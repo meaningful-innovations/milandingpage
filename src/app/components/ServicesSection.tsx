@@ -7,19 +7,22 @@ const montserrat = Montserrat({
 
 const services = [
   {
-    title: "Intelligent Document Understanding",
-    description: "Docbot leverages advanced RAG technology to deeply understand your documents, extracting context and meaning to provide accurate, relevant responses to your queries.",
-    features: ["Context-aware responses", "Multi-document analysis", "Semantic understanding"]
+    title: "DocBot - Intelligent Document Assistant",
+    description: "DocBot leverages advanced RAG technology to deeply understand your documents, extracting context and meaning to provide accurate, relevant responses to your queries.",
+    features: ["Context-aware responses", "Multi-document analysis", "Semantic understanding"],
+    color: "text-green-400"
   },
   {
-    title: "Seamless Knowledge Integration",
-    description: "Connect Docbot to your existing knowledge base, documentation, or internal resources. Our system automatically indexes and processes your content for instant access.",
-    features: ["Real-time indexing", "Multiple source support", "Automatic updates"]
+    title: "SARA - Smart Analytics & Research Assistant",
+    description: "SARA transforms complex data into actionable insights through advanced AI-powered analytics, automating research processes and providing interactive dashboards.",
+    features: ["Data analysis intelligence", "Research automation", "Interactive insights"],
+    color: "text-blue-400"
   },
   {
-    title: "Simple Integration",
-    description: "Add Docbot to your website or application with just a single line of code. Our widget script makes it easy to deploy and customize the chatbot to match your brand.",
-    features: ["One-line implementation", "Customizable widget", "Cross-platform support"]
+    title: "Seamless Integration & Deployment",
+    description: "Both DocBot and SARA integrate seamlessly into your existing workflows. Deploy with simple implementation and enjoy cross-platform support with customizable interfaces.",
+    features: ["One-line implementation", "Customizable interfaces", "Cross-platform support"],
+    color: "text-purple-400"
   }
 ];
 
@@ -28,10 +31,10 @@ export default function ServicesSection() {
     <div id="services-section" className={`w-full md:w-[80%] py-16 px-4 md:px-10 border-t border-gray-800 ${montserrat.className}`}>
       <div className="text-center mb-16">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">
-          Introducing <span className="underline decoration-blue-100 decoration-2 underline-offset-8">Docbot</span>
+          Introducing Our <span className="underline decoration-blue-100 decoration-2 underline-offset-8">Flagship Products</span>
         </h2>
         <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
-          A powerful RAG-powered chatbot that transforms how you interact with your documents and knowledge base
+          DocBot and SARA - Two powerful AI solutions that transform how you work with documents and data
         </p>
       </div>
 
@@ -41,7 +44,7 @@ export default function ServicesSection() {
             key={index}
             className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-gray-700 transition-all duration-300"
           >
-            <h3 className="text-xl font-bold mb-4 text-white">{service.title}</h3>
+            <h3 className={`text-xl font-bold mb-4 ${service.color}`}>{service.title}</h3>
             <p className="text-gray-400 mb-6">{service.description}</p>
             <ul className="space-y-2">
               {service.features.map((feature, idx) => (

@@ -2,7 +2,7 @@ import HeroSection from "./components/HeroSection";
 import ServicesSection from "./components/ServicesSection";
 import Header from "./components/Header";
 import AboutSection from "./components/AboutSection";
-import DocBotAbout from "./components/DocBotAbout";
+import ProductsAbout from "./components/ProductsAbout";
 import Footer from "./components/Footer";
 import ContactSection from "./components/ContactSection";
 import VideoSection from "./components/VideoSection";
@@ -13,8 +13,8 @@ export default function Home() {
       <Header />
       <HeroSection />
       <VideoSection />
-      <ServicesSection />
-      <DocBotAbout />
+      {/* <ServicesSection /> */}
+      <ProductsAbout />
       <AboutSection />
       {/* <ContactSection /> */}
       <Footer />
