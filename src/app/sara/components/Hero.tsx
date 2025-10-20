@@ -12,7 +12,7 @@ export default function Hero() {
       {/* bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:100px_100px] opacity-20 */}
       <div className="absolute inset-0 "></div>
       
-      <div className="relative z-10 w-full bg-black/50  px-4 sm:px-6 lg:px-0 h-screen flex flex-col justify-between">
+      <div className="relative z-10 w-full bg-black/50   sm:px-6 lg:px-0 h-screen flex flex-col justify-between">
         {/* Main Headline - Centered */}
         <div className="flex-1 w-full lg:w-fit flex items-center justify-center lg:px-[10%] px-4">
           <h1
