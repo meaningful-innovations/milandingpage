@@ -37,7 +37,7 @@ export default function AboutSection() {
               About <br /> <span className=" decoration-blue-100 decoration-2 underline-offset-8">Meaningful Innovations</span>
             </h2>
             <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto lg:mx-0">
-              We're a team of AI enthusiasts and innovators dedicated to transforming how organizations work with documents and data through DocBot and SARA.
+              We're a team of AI enthusiasts and innovators dedicated to transforming how organizations work with documents and data through Docbot and SARA.
             </p>
           </div>
           <div className="">
@@ -56,14 +56,14 @@ export default function AboutSection() {
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 h-full">
             <h3 className="text-xl font-bold mb-4 text-white">Our Mission</h3>
             <p className="text-gray-400 text-sm md:text-lg">
-              At Meaningful Innovations, we're committed to making AI technology accessible and practical for businesses of all sizes. Through DocBot and SARA, we create solutions that not only solve complex problems but also deliver tangible value to our users.
+              At Meaningful Innovations, we're committed to making AI technology accessible and practical for businesses of all sizes. Through Docbot and SARA, we create solutions that not only solve complex problems but also deliver tangible value to our users.
             </p>
           </div>
 
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 h-full">
             <h3 className="text-xl font-bold mb-4 text-white">Our Approach</h3>
             <p className="text-gray-400 text-sm md:text-lg">
-              We combine cutting-edge AI research with practical business needs to create DocBot and SARA - solutions that are both powerful and easy to use. Our focus on user experience and reliability sets us apart in the industry.
+              We combine cutting-edge AI research with practical business needs to create Docbot and SARA - solutions that are both powerful and easy to use. Our focus on user experience and reliability sets us apart in the industry.
             </p>
           </div>
         {/* <div className="space-y-6">

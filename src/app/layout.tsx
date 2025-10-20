@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Meaningful Innovations | AI Solutions & Research",
-  description: "Pioneering AI solutions and research organization developing cutting-edge technologies including DocBot, our advanced document processing system. Founded by industry experts in AI and machine learning.",
-  keywords: "AI research, artificial intelligence, machine learning, document processing, DocBot, Meaningful Innovations, Glen Brauer, Josh Randall, Amit Bhattacharya",
+  description: "Pioneering AI solutions and research organization developing cutting-edge technologies including Docbot, our advanced document processing system. Founded by industry experts in AI and machine learning.",
+  keywords: "AI research, artificial intelligence, machine learning, document processing, Docbot, Meaningful Innovations, Glen Brauer, Josh Randall, Amit Bhattacharya",
   authors: [
     { name: "Glen Brauer" },
     { name: "Josh Randall" },

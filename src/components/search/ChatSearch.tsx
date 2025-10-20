@@ -128,7 +128,7 @@ const ChatSearch = forwardRef<ChatSearchRef, ChatSearchProps>((props, ref) => {
 
     return [{
       type: 'bot' as const,
-      content: `Welcome to SFU DocBot! 👋 I'm here to help you with your questions about SFU Alumni Services.
+      content: `Welcome to SFU Docbot! 👋 I'm here to help you with your questions about SFU Alumni Services.
 
 Here are some common questions about ${firstCategory}:`,
       timestamp: new Date()

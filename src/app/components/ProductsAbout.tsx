@@ -29,14 +29,14 @@ export default function ProductsAbout() {
         Our <span className=" decoration-blue-100 decoration-2 underline-offset-8">Flagship Products</span>
         </h2>
         {/* <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
-          DocBot and SARA - Two powerful AI solutions designed to transform how you work with documents and data
+          Docbot and SARA - Two powerful AI solutions designed to transform how you work with documents and data
         </p> */}
       </div>
 
-      {/* DocBot Section */}
+      {/* Docbot Section */}
       <div className="mb-16">
         <div className="text-start mb-8">
-          <h3 className="text-[5rem] font-bold text-white mb-2">DocBot</h3>
+          <h3 className="text-[5rem] font-bold text-white mb-2">Docbot</h3>
           <p className="text-blue-600 font-semibold text-lg">Artificial Intelligence RAG Bot</p>
         </div>
         

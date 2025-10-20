@@ -54,7 +54,7 @@ export const NoAccountPrompt = () => {
 
   return (
     <div className="w-1/2 m-auto h-1/2 py-10 flex flex-col items-center justify-between gap-5 text-white border-1 border-green-500 rounded-lg shadow-lg">
-      <h1 className="text-4xl text-center text-green-500">Welcome to <span className="text-white">DocBot</span> <br /> Your One Stop Document Assistant.</h1>
+      <h1 className="text-4xl text-center text-green-500">Welcome to <span className="text-white">Docbot</span> <br /> Your One Stop Document Assistant.</h1>
       
       {error && (
         <div className="text-red-500 mb-4">
@@ -104,7 +104,7 @@ export const NoAccountPrompt = () => {
             onClick={() => handleDepartmentSelect(selectedDepartment)}
             className="bg-green-500 hover:bg-green-600 text-white px-6 py-2 rounded-lg transition-colors duration-200"
           >
-            Launch DocBot
+            Launch Docbot
           </button>
         )}
       </div>

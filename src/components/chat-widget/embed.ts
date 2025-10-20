@@ -8,7 +8,7 @@ interface WidgetConfig {
   };
 }
 
-class DocBotWidget {
+class DocbotWidget {
   private config: WidgetConfig;
   private container: HTMLDivElement | null = null;
 
@@ -38,7 +38,7 @@ class DocBotWidget {
     if (!this.container) return;
 
     // Create the widget instance
-    const widget = new (window as any).DocBotWidget({
+    const widget = new (window as any).DocbotWidget({
       departmentId: this.config.departmentId,
       theme: this.config.theme,
     });
@@ -49,12 +49,12 @@ class DocBotWidget {
 }
 
 // Make the widget available globally
-(window as any).DocBotWidget = DocBotWidget;
+(window as any).DocbotWidget = DocbotWidget;
 
 // Example usage:
 /*
 <script>
-  new DocBotWidget({
+  new DocbotWidget({
     departmentId: 'your-department-id',
     theme: {
       primaryColor: '#0070f3',

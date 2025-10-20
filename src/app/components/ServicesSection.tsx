@@ -7,8 +7,8 @@ const montserrat = Montserrat({
 
 const services = [
   {
-    title: "DocBot - Intelligent Document Assistant",
-    description: "DocBot leverages advanced RAG technology to deeply understand your documents, extracting context and meaning to provide accurate, relevant responses to your queries.",
+    title: "Docbot - Intelligent Document Assistant",
+    description: "Docbot leverages advanced RAG technology to deeply understand your documents, extracting context and meaning to provide accurate, relevant responses to your queries.",
     features: ["Context-aware responses", "Multi-document analysis", "Semantic understanding"],
     color: "text-green-400"
   },
@@ -20,7 +20,7 @@ const services = [
   },
   {
     title: "Seamless Integration & Deployment",
-    description: "Both DocBot and SARA integrate seamlessly into your existing workflows. Deploy with simple implementation and enjoy cross-platform support with customizable interfaces.",
+    description: "Both Docbot and SARA integrate seamlessly into your existing workflows. Deploy with simple implementation and enjoy cross-platform support with customizable interfaces.",
     features: ["One-line implementation", "Customizable interfaces", "Cross-platform support"],
     color: "text-purple-400"
   }
@@ -34,7 +34,7 @@ export default function ServicesSection() {
           Introducing Our <span className="underline decoration-blue-100 decoration-2 underline-offset-8">Flagship Products</span>
         </h2>
         <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
-          DocBot and SARA - Two powerful AI solutions that transform how you work with documents and data
+          Docbot and SARA - Two powerful AI solutions that transform how you work with documents and data
         </p>
       </div>
 
