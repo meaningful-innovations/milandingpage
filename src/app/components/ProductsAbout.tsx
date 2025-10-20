@@ -78,7 +78,7 @@ export default function ProductsAbout() {
             <Link href="/sara" target="_blank" className="text-[5rem] font-bold text-white hover:text-green-500 transition-all duration-300">SARA</Link>
             <Link 
               href="/sara" 
-              className="px-4 py-2 bg-black border-2 border-green-600 hover:border-green-500 hover:bg-gray-900 text-white font-semibold rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl"
+              className="px-2 py-2 bg-black border-2 border-green-600 hover:border-green-500 hover:bg-gray-900 text-white font-semibold rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl text-sm "
             >
               Visit Site
             </Link>
