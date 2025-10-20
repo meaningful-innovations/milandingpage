@@ -1,13 +1,28 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Navigation() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-gray-800">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+      <div className="max-w-[90%] mx-auto px-6 sm:px-8 lg:px-12">
         <div className="flex items-center justify-between h-16">
-          <div className="flex items-center">
+          <div className="flex items-center space-x-3">
+            <Link href="/" className="flex items-center space-x-2">
+              <Image
+                src="/milogocropped.png"
+                alt="Meaningful Innovations Logo"
+                width={24}
+                height={24}
+                className="w-6 h-6"
+              />
+              <div className="hidden sm:flex flex-col">
+                <span className="text-white font-bold text-xs leading-tight">meaningful</span>
+                <span className="text-white font-bold text-xs leading-tight">innovations</span>
+              </div>
+            </Link>
+            <span className="text-gray-400 text-lg">/</span>
             <Link href="/sara" className="text-2xl font-bold bg-gradient-to-r from-green-800 to-green-500 bg-clip-text text-transparent">
               SARA
             </Link>

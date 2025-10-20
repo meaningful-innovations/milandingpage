@@ -41,35 +41,41 @@ export default function Header(props: Props) {
       }`}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
-            {/* Logo and Title - Centered on mobile */}
-            <Link href="/" className="flex items-center space-x-3 md:space-x-3 mx-auto md:mx-0">
-              <div className="flex items-center space-x-3 md:space-x-3 mx-auto md:mx-0">
-                <Image
-                  src="/milogocropped.png"
-                  alt="Meaningful Innovations Logo"
-                  width={32}
-                  height={32}
-                  className="w-8 h-8"
-                />
-                <div className="hidden md:flex flex-col">
-                  <span className="text-white font-bold text-sm leading-tight">meaningful</span>
-                  <span className="text-white font-bold text-sm leading-tight">innovations</span>
-                </div>
+            {/* Logo and Title - Left side */}
+            <Link href="/" className="flex items-center space-x-3">
+              <Image
+                src="/milogocropped.png"
+                alt="Meaningful Innovations Logo"
+                width={32}
+                height={32}
+                className="w-8 h-8"
+              />
+              <div className="hidden md:flex flex-col">
+                <span className="text-white font-bold text-sm leading-tight">meaningful</span>
+                <span className="text-white font-bold text-sm leading-tight">innovations</span>
               </div>
             </Link>
             
-            {/* Desktop Navigation */}
-            <nav className="hidden md:flex space-x-8">
-              <a href="#products-about" className="text-gray-300 hover:text-white transition-colors duration-200">
-                Products
+            {/* Desktop Navigation - Center */}
+            <nav className="hidden md:flex items-center space-x-6">
+              <a href="#products-about" className="px-4 py-2 text-white hover:text-white transition-all duration-200 rounded-lg font-bold">
+                PRODUCTS
               </a>
-              <a href="#about" className="text-gray-300 hover:text-white transition-colors duration-200">
-                About
+              <a href="#about" className="px-4 py-2  text-white hover:text-white transition-all duration-200 rounded-lg font-bold">
+                ABOUT US
               </a>
-              {/* <a href="#contact" className="text-gray-300 hover:text-white transition-colors duration-200">
-                Contact
-              </a> */}
             </nav>
+            
+            {/* SARA CTA - Right side */}
+            <div className="flex items-center">
+              <Link 
+                href="/sara" 
+                className="flex items-center space-x-2 px-4 py-2 bg-black border-2 border-green-600 hover:border-green-500 hover:bg-gray-900 text-white font-semibold rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl"
+              >
+                <span className="text-sm">Visit</span>
+                <span className="text-lg font-bold bg-gradient-to-r from-green-400 via-green-500 to-green-600 bg-clip-text text-transparent">SARA</span>
+              </Link>
+            </div>
           </div>
         </div>
       </div>

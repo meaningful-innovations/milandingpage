@@ -32,6 +32,7 @@ const config: Config = {
         'gradient-hero': 'linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%)',
         'gradient-button': 'linear-gradient(135deg, #3b82f6 0%, #2563eb 100%)',
         'gradient-card': 'linear-gradient(135deg, #111111 0%, #1a1a1a 100%)',
+        'gradient-radial': 'radial-gradient(circle, #16a34a 0%, #0f172a 50%, #0f172a 100%)',
       },
       animation: {
         blob: "blob 7s infinite",

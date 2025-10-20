@@ -40,7 +40,7 @@ export default function ProductsAbout() {
           <p className="text-blue-600 font-semibold text-lg">Artificial Intelligence RAG Bot</p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-green-500/50 transition-all duration-300">
             <h4 className="text-lg font-bold text-white mb-3">Advanced RAG Technology</h4>
             <p className="text-gray-400 text-sm">
@@ -56,23 +56,9 @@ export default function ProductsAbout() {
           </div>
           
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-green-500/50 transition-all duration-300">
-            <h4 className="text-lg font-bold text-white mb-3">Continuous Learning</h4>
-            <p className="text-gray-400 text-sm">
-              Continuously improves understanding and responses through advanced machine learning algorithms.
-            </p>
-          </div>
-          
-          <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-green-500/50 transition-all duration-300">
             <h4 className="text-lg font-bold text-white mb-3">Multi-Format Support</h4>
             <p className="text-gray-400 text-sm">
               Supports PDFs, Word documents, text files, and more with intelligent content extraction and processing.
-            </p>
-          </div>
-          
-          <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-green-500/50 transition-all duration-300">
-            <h4 className="text-lg font-bold text-white mb-3">Real-time Processing</h4>
-            <p className="text-gray-400 text-sm">
-              Instant document analysis and query responses with sub-second latency for optimal user experience.
             </p>
           </div>
           
@@ -88,11 +74,19 @@ export default function ProductsAbout() {
       {/* SARA Section */}
       <div className="mb-16">
         <div className="text-start mb-8 " >
-          <Link href="/sara" target="_blank" className="text-[5rem] font-bold text-white mb-2 hover:text-green-500 transition-all duration-300">SARA</Link>
+          <div className="flex items-center gap-6 mb-2">
+            <Link href="/sara" target="_blank" className="text-[5rem] font-bold text-white hover:text-green-500 transition-all duration-300">SARA</Link>
+            <Link 
+              href="/sara" 
+              className="px-4 py-2 bg-black border-2 border-green-600 hover:border-green-500 hover:bg-gray-900 text-white font-semibold rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl"
+            >
+              Visit Site
+            </Link>
+          </div>
           <p className="text-green-600 font-semibold text-lg">Simple Automated Reporting Assistant</p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-blue-500/50 transition-all duration-300">
             <h4 className="text-lg font-bold text-white mb-3">Data Analysis Intelligence</h4>
             <p className="text-gray-400 text-sm">
@@ -101,23 +95,9 @@ export default function ProductsAbout() {
           </div>
           
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-blue-500/50 transition-all duration-300">
-            <h4 className="text-lg font-bold text-white mb-3">Research Automation</h4>
-            <p className="text-gray-400 text-sm">
-              Automates research processes, data collection, and analysis to accelerate your research workflows.
-            </p>
-          </div>
-          
-          <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-blue-500/50 transition-all duration-300">
             <h4 className="text-lg font-bold text-white mb-3">Interactive Insights</h4>
             <p className="text-gray-400 text-sm">
               Provides interactive dashboards and real-time analytics to help you make data-driven decisions.
-            </p>
-          </div>
-          
-          <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-blue-500/50 transition-all duration-300">
-            <h4 className="text-lg font-bold text-white mb-3">Predictive Analytics</h4>
-            <p className="text-gray-400 text-sm">
-              Machine learning models that predict trends, patterns, and outcomes from your data with high accuracy.
             </p>
           </div>
           
