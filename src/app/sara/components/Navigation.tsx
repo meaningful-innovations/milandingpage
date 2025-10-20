@@ -29,15 +29,15 @@ export default function Navigation() {
           </div>
           
           <div className="hidden md:flex items-center space-x-8">
-            <Link href="#features" className="text-gray-300 hover:text-white transition-colors">
-              Features
+            <Link href="#features" className="text-white font-bold hover:text-white transition-colors">
+              FEATURES
             </Link>
-            <Link href="#how-it-works" className="text-gray-300 hover:text-white transition-colors">
-              How It Works
+            <Link href="#how-it-works" className="text-white font-bold hover:text-white transition-colors">
+              HOW IT WORKS
             </Link>
             
-            <Link href="#contact" className="text-gray-300 hover:text-white transition-colors">
-              Contact
+            <Link href="#contact" className="text-white font-bold hover:text-white transition-colors">
+              CONTACT
             </Link>
           </div>
           

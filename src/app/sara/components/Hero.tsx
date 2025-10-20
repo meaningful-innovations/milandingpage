@@ -35,7 +35,7 @@ export default function Hero() {
         </div>
 
         {/* Bottom Section - Like Next.js Conf */}
-        <div className="flex flex-col lg:flex-row justify-between items-center bg-gradient-to-r from-gray-950 via-green-800 to-gray-950 w-full h-auto lg:h-[30%] pb-8 px-4 pt-8 sm:px-6 lg:px-[5%] rounded-md transition-colors duration-1000 ease-in-out gap-6 lg:gap-0">
+        <div className="flex flex-col lg:flex-row justify-between items-center bg-gradient-to-r from-gray-950 via-green-800 to-gray-950 w-full h-auto lg:h-[30%] pb-8 px-0 pt-8 sm:px-6 lg:px-[5%] rounded-md transition-colors duration-1000 ease-in-out gap-6 lg:gap-0">
           {/* Left Side - Main Content */}
           <div className="space-y-4 text-center lg:text-left">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white">
