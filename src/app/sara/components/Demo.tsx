@@ -20,7 +20,7 @@ export default function Demo() {
             <div className="relative aspect-video rounded-2xl overflow-hidden ring-1 ring-black/5 shadow-2xl bg-black">
               <iframe
                 className="w-full h-full"
-                src="https://www.youtube.com/embed/EMi_BCmhgEA?modestbranding=1&rel=0&showinfo=0&controls=1&autoplay=0&mute=0&enablejsapi=1"
+                src="https://www.youtube.com/embed/EMi_BCmhgEA?modestbranding=1&rel=0&showinfo=0&controls=1&autoplay=0&mute=0&enablejsapi=1&vq=hd720"
                 title="SARA Demo Video"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
