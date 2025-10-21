@@ -10,17 +10,17 @@ export default function Contact() {
     <section id="contact" className="py-24 bg-gray-950">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div className="text-center grid grid-cols-1 lg:grid-cols-2 items-center space-y-16">
-        <div className="space-y-4 text-start">
-            <h2 className="text-4xl md:text-5xl  font-bold text-white">
+        <div className="space-y-4 text-center md:text-start">
+            <h2 className="text-2xl md:text-5xl  font-bold text-white">
               Get in Touch
             </h2>
-            <p className="text-xl text-gray-400 max-w-3xl mx-auto">
+            <p className="text-base md:text-xl text-gray-400 max-w-3xl mx-auto">
               Ready to transform your data analysis? Let's discuss how SARA can help your organization.
             </p>
-            <p className="text-xl text-gray-400 max-w-3xl mx-auto">
+            <p className="text-base md:text-xl text-gray-400 max-w-3xl mx-auto">
               Our team will get back to you as soon as possible.
             </p>
-            <p className="text-xl text-white max-w-3xl mx-auto">
+            <p className="text-base md:text-xl text-white max-w-3xl mx-auto">
               Email: <a href="mailto:hello@sara.ai" className="text-green-500 hover:text-green-600">info@meaningfulinnovations.org</a>
             </p>
             {/* <p className="text-xl text-gray-400 max-w-3xl mx-auto">
@@ -28,10 +28,10 @@ export default function Contact() {
             </p> */}
             
           </div>
-          <div className=" gap-16 max-w-full sm:max-w-6xl sm:mx-auto mx-4">
+          <div className=" gap-16 max-w-full sm:max-w-6xl sm:mx-auto mx-0">
             {/* Contact Form */}
             <div className="bg-gray-900/50 p-8 text-start rounded-2xl border border-gray-800">
-              <h3 className="text-2xl font-semibold text-white mb-6">Send us a message</h3>
+              <h3 className="text-xl md:text-2xl text-center md:text-start font-semibold text-white mb-6">Send us a message</h3>
               {state && (
                 <div className={`mb-6 p-4 rounded-lg ${
                   state.success 

@@ -24,13 +24,13 @@ const stats = [
 export default function ProductsAbout() {
   return (
     <div id="products-about" className={`w-full md:w-[80%] py-16 px-4 md:px-10 border-t border-gray-800 ${montserrat.className}`}>
-      <div className="text-start mb-10">
-        <h2 className="text-3xl md:text-4xl font-bold mb-4 text-gray-400">
-        Our <span className=" decoration-blue-100 decoration-2 underline-offset-8">Flagship Products</span>
+      <div className="md:text-start text-center mb-10">
+        <h2 className="text-[3rem] md:text-[4rem] font-bold mb-4 text-white">
+        Our <span className=" decoration-blue-100 decoration-2 underline-offset-8"> Products</span>
         </h2>
-        {/* <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
+        <p className="text-gray-400 text-lg md:text-xl md:text-start text-center max-w-2xl md:max-w-full mx-auto md:mx-0">
           Docbot and SARA - Two powerful AI solutions designed to transform how you work with documents and data
-        </p> */}
+        </p>
       </div>
 
       {/* Docbot Section */}
