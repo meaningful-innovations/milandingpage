@@ -10,19 +10,19 @@ import Transition2 from './components/Transition2';
 import Contact from './components/Contact';
 
 export const metadata: Metadata = {
-  title: 'Engage - See the Health of Your Procedures',
-  description: 'Web-based app for higher ed and complex institutions: see "the Engage"—procedure health at a glance. Crowd-sourced ratings and feedback, colour-coded views across departments, saved views for meetings. Process visualization meets employee voice.',
-  keywords: 'procedure health, process visualization, higher education, CIO, operational efficiency, crowd feedback, procedure feedback, department workflows, engagement points, Meaningful Innovations',
+  title: 'Engage - SFU Procedures Application',
+  description: 'One place to find, improve, and manage organizational procedures—with visibility, feedback, and control for teams and leaders.',
+  keywords: 'procedure management, organizational procedures, higher education, procedure feedback, department procedures, SFU, Meaningful Innovations',
   openGraph: {
-    title: 'Engage - See the Health of Your Procedures',
-    description: 'See the Engage: procedure health at a glance. Crowd-sourced feedback, colour-coded views, built for higher ed.',
+    title: 'Engage - SFU Procedures Application',
+    description: 'Find, improve, and manage procedures with visibility and feedback for teams and leaders.',
     type: 'website',
     siteName: 'Engage',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Engage - See the Health of Your Procedures',
-    description: 'Procedure health at a glance. Process visualization + crowd feedback for higher ed.',
+    title: 'Engage - SFU Procedures Application',
+    description: 'Organizational procedure visibility and feedback for teams and leaders.',
   },
 };
 

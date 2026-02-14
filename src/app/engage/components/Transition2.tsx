@@ -25,14 +25,14 @@ export default function Transition2() {
           <div className="min-h-[120px] flex items-center justify-center">
             <h2 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight relative">
               <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent ">
-                Born from Higher Ed
+                Reliable & Connected
               </span>
             </h2>
           </div>
 
           <div className="max-w-4xl mx-auto">
             <p className="text-xl md:text-2xl text-gray-300 leading-relaxed">
-              CIOs and VPs are focused on efficiency like never before. Engage came from listening at conferences: leadership needs to see procedure health; staff need a way to be heard. Built for higher ed and complex institutions—strong governance, measurable impact, Canadian-grown.
+              Secure data, automatic notifications, and document storage that keeps everything in sync—so your team sees the same picture.
             </p>
           </div>
 

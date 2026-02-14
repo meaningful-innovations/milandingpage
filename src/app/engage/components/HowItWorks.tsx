@@ -37,7 +37,7 @@ export default function HowItWorks() {
                 How It Works
               </h2>
               <p className="text-xl text-gray-400 leading-relaxed">
-                From staff voice to leadership visibility—procedure health and flow across your organization
+                Find procedures, share feedback, and keep everything up to date—all in one place
               </p>
             </div>
           </div>
@@ -47,35 +47,35 @@ export default function HowItWorks() {
               {[
                 {
                   step: "01",
-                  title: "Staff Rate & Recommend",
-                  description: "Employees rate and rank procedures, give feedback, and suggest improvements. Earn engagement points. No more recommendations going unnoticed.",
+                  title: "Find What You Need",
+                  description: "Sign in and browse procedures by department. See how each one is doing and how it’s changed over time.",
                   details: [
-                    "Rate and rank procedures",
-                    "Feedback and recommendations",
-                    "Engagement points (e.g. redeemable)",
-                    "Who-does-what clarity for new staff"
+                    "Secure sign-in",
+                    "Browse by department",
+                    "Health and revision visibility",
+                    "View documents in-app"
                   ]
                 },
                 {
                   step: "02",
-                  title: "Leadership Sees the Engage",
-                  description: "One place to collect and consolidate feedback from hundreds of staff. Colour-coded health, flow within and across departments, AI-summarized insights.",
+                  title: "Contribute & Update",
+                  description: "Add comments, react to others’ feedback, and tag colleagues. Upload new or revised procedures so the whole team stays current.",
                   details: [
-                    "Procedure health at a glance",
-                    "Within and between departments",
-                    "AI summaries of feedback",
-                    "Show/hide assets to focus"
+                    "Comments and reactions",
+                    "Tag colleagues",
+                    "Upload and version documents",
+                    "Recognition for contributions"
                   ]
                 },
                 {
                   step: "03",
-                  title: "Use Views in Meetings & Act",
-                  description: "Save views for different parts of the agenda. Share the right view in the room. Prioritize and act with full context—built for the discussion.",
+                  title: "Oversight & Notifications",
+                  description: "Leaders get a clear view of procedure health and engagement. Admins manage access and structure; stakeholders are notified when things change.",
                   details: [
-                    "Saved views per meeting/agenda",
-                    "Share views in the room",
-                    "Links to documented procedures",
-                    "Steady, measurable improvement"
+                    "Overview and metrics",
+                    "Admin controls",
+                    "Department and user management",
+                    "Automatic notifications"
                   ]
                 }
               ].map((step, index) => (

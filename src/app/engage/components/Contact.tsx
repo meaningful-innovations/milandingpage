@@ -15,7 +15,7 @@ export default function Contact() {
               Get in Touch
             </h2>
             <p className="text-base md:text-xl text-gray-400 max-w-3xl mx-auto">
-              Ready to see the Engage? We&apos;re preparing a pilot with SFU&apos;s School of Medicine and Fraser Health, and exploring expansion in higher education. For CIOs, VPs, and ops leaders who want procedure health at a glance—let&apos;s talk.
+              Want a clearer view of your procedures and how teams engage with them? Get in touch for demos or pilots—including SFU and higher ed.
             </p>
             <p className="text-base md:text-xl text-gray-400 max-w-3xl mx-auto">
               Our team will get back to you as soon as possible.

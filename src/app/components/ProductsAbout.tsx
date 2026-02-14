@@ -29,7 +29,7 @@ export default function ProductsAbout() {
         Our <span className=" decoration-blue-100 decoration-2 underline-offset-8"> Products</span>
         </h2>
         <p className="text-gray-400 text-lg md:text-xl md:text-start text-center max-w-2xl md:max-w-full mx-auto md:mx-0">
-          Engage, SARA, and Docbot - Procedure health & crowd feedback, data, and documents
+          Engage, SARA, and Docbot - Organizational procedures, data, and documents
         </p>
       </div>
 
@@ -45,35 +45,35 @@ export default function ProductsAbout() {
               Visit Site
             </Link>
           </div>
-          <p className="text-blue-600 font-semibold text-lg">See the Engage</p>
+          <p className="text-blue-600 font-semibold text-lg">Procedure Health<br />At Glance</p>
         </div>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-blue-500/50 transition-all duration-300">
-            <h4 className="text-lg font-bold text-white mb-3">Procedure Health at a Glance</h4>
+            <h4 className="text-lg font-bold text-white mb-3">Auth & Procedure Management</h4>
             <p className="text-gray-400 text-sm">
-              Colour-coded health (green to red) of procedures within and across departments—like an air quality map for your org. Leadership sees what they couldn&apos;t before.
+              Email/password sign-in via Supabase. Browse procedures by department, health scores, revision history. DOCX/PDF with embedded viewers.
             </p>
           </div>
           
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-blue-500/50 transition-all duration-300">
-            <h4 className="text-lg font-bold text-white mb-3">Crowd-Sourced Feedback</h4>
+            <h4 className="text-lg font-bold text-white mb-3">Document Upload & Versioning</h4>
             <p className="text-gray-400 text-sm">
-              Staff rate, rank, and recommend. One place to collect feedback from hundreds of employees. Engagement points, AI summaries, saved views for meetings.
+              Upload new procedures or revisions, revision notes, and metadata. Email notifications for uploads. Contribution points and gamified badges.
             </p>
           </div>
           
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-blue-500/50 transition-all duration-300">
-            <h4 className="text-lg font-bold text-white mb-3">Built for Higher Ed</h4>
+            <h4 className="text-lg font-bold text-white mb-3">Collaboration & People</h4>
             <p className="text-gray-400 text-sm">
-              Born from conversations with CIOs and VPs focused on efficiency. Process visualization and crowd feedback in one seamless experience—no single product does both.
+              Threaded comments, like/upvote, tag and mention. People directory, departments, job titles. Admin panel for permissions and roles.
             </p>
           </div>
           
           <div className="bg-gray-900/50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 hover:border-blue-500/50 transition-all duration-300">
-            <h4 className="text-lg font-bold text-white mb-3">Who-Does-What & Onboarding</h4>
+            <h4 className="text-lg font-bold text-white mb-3">Overview & Integration</h4>
             <p className="text-gray-400 text-sm">
-              See how procedures connect across departments. New staff get clarity; recommendations don&apos;t go unnoticed. Strong governance, Canadian-grown.
+              Overview dashboard, multi-tab nav (Procedures, People, Admin, Chatbot). Resend for email, Vercel Blob for docs. Dark mode, responsive, accessible.
             </p>
           </div>
         </div>

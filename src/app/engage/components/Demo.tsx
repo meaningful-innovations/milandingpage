@@ -10,7 +10,7 @@ export default function Demo() {
               See Engage in Action
             </h2>
             <p className="text-xl text-gray-400 max-w-3xl mx-auto">
-              See procedure health, crowd feedback, and how procedures flow across departments
+              See how teams find, improve, and manage procedures in one place
             </p>
           </div>
 

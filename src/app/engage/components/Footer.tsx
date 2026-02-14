@@ -13,13 +13,11 @@ export default function Footer() {
               Engage
             </span>
 
-            <div className="text-[1.0rem] md:text-[1.8rem] w-fit text-left font-medium text-blue-300/80 leading-tight flex items-center pb-[0.15em]">
-              See the Engage
+            <div className="text-[1.0rem] md:text-[1.8rem] w-fit text-center font-medium text-blue-300/80 leading-tight pb-[0.15em]">
+              <span className="block">Procedure Health</span>
+              <span className="block">At Glance</span>
             </div>
 
-          </div>
-          <div className="text-center text-[1.0rem] md:text-[2rem] font-medium text-gray-400 overflow-visible">
-            <p className="pb-[0.15em]">Procedure health at a glance</p>
           </div>
 
         </div>

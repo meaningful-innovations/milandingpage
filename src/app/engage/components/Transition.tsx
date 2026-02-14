@@ -25,14 +25,14 @@ export default function Transition() {
           <div className="min-h-[120px] flex items-center justify-center">
             <h2 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight relative">
               <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent ">
-                No Single Product Does This
+                Designed for How You Work
               </span>
             </h2>
           </div>
 
           <div className="max-w-4xl mx-auto">
             <p className="text-xl md:text-2xl text-gray-300 leading-relaxed">
-              Process maps, feedback tools, and idea platforms exist separately. Engage marries procedure visualization with crowd-sourced feedback in one seamless experience—tailored for higher ed and complex institutions.
+              One interface for procedures, people, and oversight—with search, quick links, and a layout that works on any device.
             </p>
           </div>
 

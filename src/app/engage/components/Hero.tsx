@@ -12,14 +12,15 @@ export default function Hero() {
         <div className="flex-1 w-full lg:w-fit flex items-center justify-center lg:px-[10%] px-4">
           <h1
             className="flex items-center justify-center min-h-[4rem] py-2 sm:min-h-[6rem] lg:min-h-[8rem] group relative"
-            aria-label="Engage - See the health of your procedures"
+            aria-label="Engage - Procedure Health At Glance"
           >
             <div className="relative w-full flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 z-10">
               <span className="text-[4rem] sm:text-[6rem] lg:text-[10rem] font-bold bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-clip-text text-transparent tracking-tight leading-none pb-[0.15em]">
                 Engage
               </span>
-              <div className="subtext text-[1rem] sm:text-[1.4rem] lg:text-[1.8rem] w-fit text-center sm:text-left font-medium text-blue-300/80 leading-tight relative flex items-center">
-                <div>See the Engage</div>
+              <div className="subtext-reveal text-[1rem] sm:text-[1.4rem] lg:text-[1.8rem] w-fit text-center sm:text-left font-medium text-blue-300/80 leading-tight pb-[0.15em]">
+                <span className="block">Procedure Health</span>
+                <span className="block">At Glance</span>
               </div>
             </div>
           </h1>
@@ -28,10 +29,10 @@ export default function Hero() {
         <div className="flex flex-col lg:flex-row justify-between items-center bg-gradient-to-r from-gray-950 via-blue-900 to-gray-950 w-full h-auto lg:h-[30%] pb-8 px-0 pt-8 sm:px-6 lg:px-[5%] rounded-md transition-colors duration-1000 ease-in-out gap-6 lg:gap-8">
           <div className="space-y-4 text-center lg:text-left lg:max-w-xl xl:max-w-2xl">
             <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white">
-              Procedure Health at a Glance
+              Organizational Procedures, Made Simple
             </h2>
             <div className="space-y-2 text-white/80">
-              <p className="text-lg sm:text-xl lg:text-2xl">Leadership sees what they couldn&apos;t before. Staff feedback in one place—colour-coded across departments.</p>
+              <p className="text-lg sm:text-xl lg:text-2xl">One place to find, improve, and manage your organization&apos;s procedures—with visibility, feedback, and control for teams and leaders.</p>
             </div>
           </div>
 
@@ -57,90 +58,19 @@ export default function Hero() {
       </div>
 
       <style jsx>{`
-        .subtext {
-          display: inline-block;
-          width: 0;
-          white-space: nowrap;
-          overflow: hidden;
-          animation: autoReveal 2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 1s forwards;
-          vertical-align: top;
-          min-width: 0;
+        .subtext-reveal {
           opacity: 0;
           transform: translateX(-20px);
+          animation: subtextReveal 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.8s forwards;
         }
-
-        @keyframes autoReveal {
+        @keyframes subtextReveal {
           0% {
-            width: 0;
             opacity: 0;
             transform: translateX(-20px);
           }
-          30% {
-            opacity: 0.8;
-            transform: translateX(-5px);
-          }
-          60% {
-            opacity: 1;
-            transform: translateX(0);
-          }
           100% {
-            width: 12rem;
             opacity: 1;
             transform: translateX(0);
-          }
-        }
-
-        @keyframes autoRevealSm {
-          0% {
-            width: 0;
-            opacity: 0;
-            transform: translateX(-20px);
-          }
-          30% {
-            opacity: 0.8;
-            transform: translateX(-5px);
-          }
-          60% {
-            opacity: 1;
-            transform: translateX(0);
-          }
-          100% {
-            width: 16rem;
-            opacity: 1;
-            transform: translateX(0);
-          }
-        }
-
-        @keyframes autoRevealLg {
-          0% {
-            width: 0;
-            opacity: 0;
-            transform: translateX(-20px);
-          }
-          30% {
-            opacity: 0.8;
-            transform: translateX(-5px);
-          }
-          60% {
-            opacity: 1;
-            transform: translateX(0);
-          }
-          100% {
-            width: 20rem;
-            opacity: 1;
-            transform: translateX(0);
-          }
-        }
-
-        @media (min-width: 640px) {
-          .subtext {
-            animation: autoRevealSm 2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 1s forwards;
-          }
-        }
-
-        @media (min-width: 1024px) {
-          .subtext {
-            animation: autoRevealLg 2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 1s forwards;
           }
         }
       `}</style>
