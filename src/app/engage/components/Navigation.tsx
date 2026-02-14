@@ -25,10 +25,7 @@ export default function Navigation() {
             <span className="text-gray-400 text-lg">/</span>
             <Link href="/engage" className="flex flex-col sm:flex-row sm:items-baseline gap-0 sm:gap-2">
               <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-blue-400 bg-clip-text text-transparent">Engage</span>
-              <span className="text-xs font-medium text-blue-300/90 hidden sm:block leading-tight">
-                <span className="block">Procedure Health</span>
-                <span className="block">At Glance</span>
-              </span>
+              
             </Link>
           </div>
 
