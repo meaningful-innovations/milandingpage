@@ -27,11 +27,11 @@ export default function Hero() {
 
         <div className="flex flex-col lg:flex-row justify-between items-center bg-gradient-to-r from-gray-950 via-blue-900 to-gray-950 w-full h-auto lg:h-[30%] pb-8 px-0 pt-8 sm:px-6 lg:px-[5%] rounded-md transition-colors duration-1000 ease-in-out gap-6 lg:gap-8">
           <div className="space-y-4 text-center lg:text-left lg:max-w-xl xl:max-w-2xl">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white">
+            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white">
               Procedure Health at a Glance
             </h2>
             <div className="space-y-2 text-white/80">
-              <p className="text-lg sm:text-xl lg:text-2xl">Leadership sees what they couldn&apos;t before. Staff feedback in one place—colour-coded across departments like an air quality map.</p>
+              <p className="text-lg sm:text-xl lg:text-2xl">Leadership sees what they couldn&apos;t before. Staff feedback in one place—colour-coded across departments.</p>
             </div>
           </div>
 
