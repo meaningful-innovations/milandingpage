@@ -32,11 +32,11 @@ export default function EngagePage() {
       <Navigation />
       <main>
         <Hero />
-        <Features />
-        <Transition />
-        <HowItWorks />
+        {/* <Features /> */}
+        {/* <Transition /> */}
+        {/* <HowItWorks /> */}
         <Demo />
-        <Transition2 />
+        {/* <Transition2 /> */}
         <Contact />
       </main>
       <Footer />
