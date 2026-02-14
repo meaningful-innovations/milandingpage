@@ -32,7 +32,7 @@ export default function Hero() {
               Organizational Procedures, Made Simple
             </h2>
             <div className="space-y-2 text-white/80">
-              <p className="text-lg sm:text-xl lg:text-2xl">One place to find, improve, and manage your organization&apos;s procedures—with visibility, feedback, and control for teams and leaders.</p>
+              <p className="text-lg sm:text-xl lg:text-2xl">Leadership sees what they couldn't before. Staff feedback in one place—colour-coded across departments.</p>
             </div>
           </div>
 
