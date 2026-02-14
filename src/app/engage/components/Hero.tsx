@@ -18,9 +18,9 @@ export default function Hero() {
               <span className="text-[4rem] sm:text-[6rem] lg:text-[10rem] font-bold bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-clip-text text-transparent tracking-tight leading-none pb-[0.15em]">
                 Engage
               </span>
-              <div className="subtext text-[1rem] sm:text-[1.4rem] lg:text-[1.8rem] w-fit text-center sm:text-left font-medium text-blue-300/80 leading-tight relative flex items-center">
+              {/* <div className="subtext text-[1rem] sm:text-[1.4rem] lg:text-[1.8rem] w-fit text-center sm:text-left font-medium text-blue-300/80 leading-tight relative flex items-center">
                 <div>See the Engage</div>
-              </div>
+              </div> */}
             </div>
           </h1>
         </div>
