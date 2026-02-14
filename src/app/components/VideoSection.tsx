@@ -19,8 +19,8 @@ const VideoSection = () => {
         <div className="text-center mb-12 md:mb-16 lg:mb-20">
           <h2 className={`text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight ${montserrat.className}`}>
             Solving Universities' 
-            <span className="block bg-gradient-to-r from-blue-400 to-blue-900 bg-clip-text text-transparent leading-tight">
-              Major Challenges with <span className="text-blue-400 border-b-4 border-blue-400 hover:text-purple-500 hover:border-purple-500 transition-all duration-300">AI</span>
+            <span className="block bg-gradient-to-r from-blue-400 to-green-400 bg-clip-text text-transparent leading-tight">
+              Major Challenges with <span className=" hover:text-purple-500 hover:border-purple-500 transition-all duration-300">AI</span>
             </span>
           </h2>
           <p className={`text-lg sm:text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-normal ${montserrat.className}`}>
@@ -29,7 +29,7 @@ const VideoSection = () => {
         </div>
 
         {/* Video Section */}
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-4xl mx-auto">
           <div className="relative group">
             {/* Video Container with Enhanced Styling */}
             <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-2xl bg-gray-800 group-hover:border-white/50 transition-all duration-500" style={{

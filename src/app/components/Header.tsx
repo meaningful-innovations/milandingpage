@@ -66,8 +66,15 @@ export default function Header(props: Props) {
               </a>
             </nav>
             
-            {/* SARA CTA - Right side */}
-            <div className="flex items-center">
+            {/* Product CTAs - Right side */}
+            <div className="flex items-center gap-3">
+              <Link 
+                href="/engage" 
+                className="flex items-center space-x-2 px-4 py-2 bg-black border-2 border-blue-600 hover:border-blue-500 hover:bg-gray-900 text-white font-semibold rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl"
+              >
+                <span className="text-sm">Visit</span>
+                <span className="text-lg font-bold bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-clip-text text-transparent">Engage</span>
+              </Link>
               <Link 
                 href="/sara" 
                 className="flex items-center space-x-2 px-4 py-2 bg-black border-2 border-green-600 hover:border-green-500 hover:bg-gray-900 text-white font-semibold rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl"
