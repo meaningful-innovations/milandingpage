@@ -11,11 +11,11 @@ export default function Hero() {
       <div className="relative z-10 w-full bg-black/50   sm:px-6 lg:px-0 h-screen flex flex-col justify-between">
         <div className="flex-1 w-full lg:w-fit flex items-center justify-center lg:px-[10%] px-4">
           <h1
-            className="flex items-center justify-center h-[4rem] sm:h-[6rem] lg:h-[8rem] group relative"
+            className="flex items-center justify-center min-h-[4rem] py-2 sm:min-h-[6rem] lg:min-h-[8rem] group relative"
             aria-label="Engage - See the health of your procedures"
           >
             <div className="relative w-full flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 z-10">
-              <span className="text-[4rem] sm:text-[6rem] lg:text-[10rem] font-bold bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-clip-text text-transparent tracking-tight leading-none">
+              <span className="text-[4rem] sm:text-[6rem] lg:text-[10rem] font-bold bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-clip-text text-transparent tracking-tight leading-none pb-[0.15em]">
                 Engage
               </span>
               <div className="subtext text-[1rem] sm:text-[1.4rem] lg:text-[1.8rem] w-fit text-center sm:text-left font-medium text-blue-300/80 leading-tight relative flex items-center">

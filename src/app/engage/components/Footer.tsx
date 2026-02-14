@@ -9,17 +9,17 @@ export default function Footer() {
         <div className="flex flex-col justify-between items-center space-y-8 md:space-y-0">
           <div className="relative w-full flex flex-col md:flex-row items-center justify-center gap-4 z-10">
 
-            <span className="text-[3rem] md:text-[5rem] font-bold bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-clip-text text-transparent tracking-tight leading-none">
+            <span className="text-[3rem] md:text-[5rem] font-bold bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-clip-text text-transparent tracking-tight leading-none pb-[0.15em]">
               Engage
             </span>
 
-            <div className="text-[1.0rem] md:text-[1.8rem] w-fit text-left font-medium text-blue-300/80 leading-tight flex items-center">
+            <div className="text-[1.0rem] md:text-[1.8rem] w-fit text-left font-medium text-blue-300/80 leading-tight flex items-center pb-[0.15em]">
               See the Engage
             </div>
 
           </div>
-          <div className="text-center text-[1.0rem] md:text-[2rem] font-medium text-gray-400">
-            <p>Procedure health at a glance</p>
+          <div className="text-center text-[1.0rem] md:text-[2rem] font-medium text-gray-400 overflow-visible">
+            <p className="pb-[0.15em]">Procedure health at a glance</p>
           </div>
 
         </div>
