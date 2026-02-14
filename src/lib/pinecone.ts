@@ -1,9 +1,9 @@
-import { Pinecone } from '@pinecone-database/pinecone';
-
-let pineconeClient: Pinecone | null = null;
+// Dynamic import so Pinecone is only loaded at runtime (avoids ETIMEDOUT during next build)
+let pineconeClient: InstanceType<Awaited<typeof import('@pinecone-database/pinecone')['Pinecone']>> | null = null;
 
 export async function getPineconeIndex() {
   if (!pineconeClient) {
+    const { Pinecone } = await import('@pinecone-database/pinecone');
     const apiKey = process.env.PINECONE_API_KEY;
     if (!apiKey) {
       throw new Error('PINECONE_API_KEY is not set');
